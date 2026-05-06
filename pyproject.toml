@@ -1,0 +1,9 @@
+[project]
+name = "trip-planner"
+version = "0.1.0"
+description = "Plan a trip for any city worldwide with real time data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.17",
+]
